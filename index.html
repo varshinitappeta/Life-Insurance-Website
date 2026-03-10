@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tata AIA Life Insurance</title>
+  <link rel="icon" type="image/jpg" href="favi.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #E0FFFF;
+    }
+
+    nav.topnav {
+      background-color: #333;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    nav.topnav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    nav.topnav li {
+      margin-right: 10px;
+    }
+
+    nav.topnav a {
+      display: block;
+      color: black;
+      background-color: white;
+      padding: 10px 14px;
+      text-decoration: none;
+      font-size: 17px;
+      border-radius: 4px;
+    }
+
+    nav.topnav a:focus,
+    nav.topnav a:hover {
+      background-color: #ddd;
+      color: black;
+      outline: 2px solid #000;
+    }
+
+    nav.topnav a.active {
+      background-color: red;
+      color: white;
+    }
+
+    .search-bar {
+      padding: 8px;
+      font-size: 16px;
+      margin-left: auto;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    header {
+      padding: 20px 40px;
+    }
+
+    header h1 {
+      font-size: 50px;
+      font-family: 'Times New Roman', serif;
+      color: #00008B;
+      margin: 0;
+    }
+
+    header h2 {
+      font-size: 30px;
+      font-family: 'Times New Roman', serif;
+      color: black;
+      margin: 10px 0 0 0;
+    }
+
+    .intro {
+      padding: 0 40px;
+      font-size: 20px;
+      color: blue;
+      font-family: 'Times New Roman', serif;
+    }
+
+    .form-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .image-box {
+      flex: 2;
+      max-width: 500px;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: auto;
+      border: 2px dotted black;
+      border-radius: 8px;
+    }
+
+    .form-box {
+      flex: 2;
+      min-width: 280px;
+      max-width: 400px;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .form-box h3 {
+      font-family: 'Times New Roman', serif;
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #4B0082;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    label.required::after {
+      content: " *";
+      color: red;
+    }
+
+    input[type="text"],
+    input[type="date"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    fieldset {
+      margin-top: 15px;
+      border: none;
+      padding: 0;
+    }
+
+    legend {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .gender-options label {
+      margin-right: 15px;
+    }
+
+    input[type="submit"] {
+      margin-top: 20px;
+      padding: 12px;
+      background-color: #4B0082;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 18px;
+      border-radius: 4px;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #6A5ACD;
+    }
+
+    nav.plan-links {
+      margin-top: 20px;
+      font-size: 18px;
+      font-family: 'Times New Roman', serif;
+    }
+
+    nav.plan-links a {
+      margin-right: 10px;
+      text-decoration: none;
+      color: #00008B;
+    }
+
+    .info-section {
+      padding: 0 40px;
+    }
+
+    .info-section h3 {
+      font-size: 28px;
+      color: #4B0082;
+    }
+
+    .info-section h4 {
+      font-size: 175%;
+      color: BlueViolet;
+      text-align: center;
+    }
+
+    .info-section h5 {
+      font-size: 130%;
+      text-align: center;
+    }
+
+    .info-section p {
+      font-size: 20px;
+      font-family: 'Times New Roman', serif;
+    }
+
+    footer {
+      background-color: #f1f1f1;
+      font-size: 14px;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .form-section {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .image-box, .form-box {
+        max-width: 100%;
+      }
+
+      header h1, header h2, .intro {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="topnav" aria-label="Main Navigation">
+    <ul>
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="term.html">Term Insurance</a></li>
+      <li><a href="service.html">Customer Service</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <form action="/search" method="get" style="margin-left:auto;">
+      <input type="search" name="query" placeholder="Search..." class="search-bar" aria-label="Search">
+      <button type="submit">Search</button>
+    </form>
+  </nav>
+
+  <header>
+    <h1><span style="color:blue">Tata</span> <span style="color:red">AIA</span> Life Insurance</h1>
+    <h2>A promise today for your peace tomorrow</h2>
+  </header>
+
+  <div class="intro">
+    <p>A Term Plan that puts your life first.</p>
+  </div>
+
+  <div class="form-section">
+    <div class="image-box">
+      <img src="https://currentaffairs.adda247.com/wp-content/uploads/multisite/sites/5/2024/08/27123019/tata-aia-ed.jpg" alt="Tata AIA Sampoorna Raksha Promise">
+    </div>
+
+    <div class="form-box">
+      <h3>Customer Details</h3>
+     <p><strong>Note: All fields marked in * are mandatory</strong></p>
+      <form action="/action_page.php" aria-label="Customer Details Form">
+        <label for="fname" class="required">First Name</label>
+        <input type="text" id="fname" name="fname" required>
+
+        <label for="lname" class="required">Last Name</label>
+        <input type="text" id="lname" name="lname" required>
+
+        <fieldset>
+          <legend class="required">Gender</legend>
+          <div class="gender-options">
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+          </div>
+        </fieldset><br>
+
+        <label for="DOB" class="required">Date of Birth(DD/MM/YYYY)</label>
+        <input type="date" id="DOB" name="DOB" required>
+
+        <input type="submit" value="Submit">
+
+        <nav class="plan-links">
+          <p style="font-size:23px">Type of Plan:</p>
+          <a href="term.html" style="font-size:20px">Term</a> |
+          <a href="savings.html" style="font-size:20px">Savings</a>
+        </nav>
+      </form>
+    </div>
+  </div>
+
+  <div class="info-section">
+    <h3>Life Insurance</h3>
+    <p>Life Insurance is a formal agreement between you and an insurance company. The company agrees to provide a specified amount to designated beneficiaries upon the insured person's passing. The policyholder pays regular premiums to maintain coverage.</p>
+    <p>Some policies may offer additional benefits, such as payments in case of serious illness or returns at the end of the contract term. These help secure your family financially during difficult times.</p>
+    <h4>Life Insurance plans for everyone</h4>
+    <h5>Select the plan that fits your goal.</h5>
+  </div>
+
+  <footer>
+    <p>
+      Tata AIA Life Insurance<br>
+      Protecting families and securing future since 1980<br>
+      Address: Balaji Nagar, Kukatpally, Hyderabad-500072<br>
+      Contact: 9966467755
+    </p>
+    <p>
+     <a href="https://www.tataaia.com">More about TATA</a> |
+      <a href="FAQ.html">Frequently Asked Questions</a>
+    </p>
+  </footer>
+</body>
+</html>
