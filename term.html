@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TATA AIA - Term Insurance</title>
+  <link rel="icon" type="image/jpg" href="favi.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: LightCyan;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      padding: 20px 40px;
+      background-color: #f9f9f9;
+    }
+
+    header h1 {
+      font-family: 'Times New Roman', serif;
+      font-size: 50px;
+      color: #6b2cd3;
+      margin: 0;
+    }
+
+    main {
+      padding: 40px 20px;
+    }
+
+    .button-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .button {
+      background-color: white;
+      border: 2px solid #6b2cd3;
+      color: black;
+      padding: 15px 32px;
+      text-align: center;
+      font-size: 18px;
+      cursor: pointer;
+      border-radius: 8px;
+      width: 280px;
+      transition: background-color 0.3s ease;
+    }
+
+    .button:hover,
+    .button:focus {
+      background-color: #e6e6fa;
+      outline: 2px solid #6b2cd3;
+    }
+
+    @media (max-width: 600px) {
+      .button {
+        width: 90%;
+        font-size: 16px;
+      }
+
+      header h1 {
+        font-size: 36px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Term Plans</h1>
+  </header>
+
+  <main>
+    <nav class="button-container" aria-label="Term Insurance Plan Navigation">
+      <a href="SRP.html">
+        <button class="button" aria-label="Sampoorna Raksha Promise Plan">
+          SRP<br>(Sampoorna Raksha Promise)
+        </button>
+      </a>
+
+      <a href="MRS.html">
+        <button class="button" aria-label="Maha Raksha Supreme Plan">
+          MRS<br>(Maha Raksha Supreme)
+        </button>
+      </a>
+
+      <a href="PR pro+.html">
+        <button class="button" aria-label="Param Raksha Pro Plus Plan">
+          PR pro+<br>(Param Raksha Pro Plus)
+        </button>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
